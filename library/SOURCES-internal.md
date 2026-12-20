@@ -52,3 +52,26 @@ Notes a clinician should still weigh:
 - Caffeine and alcohol are hedged with “for many people” and “especially later in the day.” No milligram limit and no drinks-per-week number are on the page.
 - Herbal tea is a warm pause. The page says herbs may support relaxation for some people and are not a treatment, and it tells readers to ask a provider or pharmacist before a new herbal product, especially in pregnancy, while breastfeeding, for a child, or with a medicine they already take.
 - Food ideas are everyday plant-based examples. The page does not give a meal plan or a nutrient target.
+
+## longest-night-sleep-hygiene
+
+The public page gives general, everyday sleep habits for the darkest weeks of winter. It does not give a personal plan or a caffeine limit. It does not say that a routine, a tea, or a supplement treats insomnia or any sleep disorder. Health Link at 811 and 988 appear in the care callout as safety contacts. They are phone numbers, not citations of advice. The public page does not name these sources or link to them.
+
+| Source | URL | Fact it backed |
+| --- | --- | --- |
+| Published winter solstice 2026 times (e.g. freshcalendars.com, daysight.app, citing the US Naval Observatory) | https://freshcalendars.com/news/winter-solstice-2026-december-21-shortest-day-sunset-times/ | The December solstice in 2026 falls on Monday, December 21, at 20:50 UTC (1:50 p.m. Mountain). The article, published Sunday, December 20, says "This week brings the longest night of the year" and "around the winter solstice", without naming a date. |
+| Canadian 24-Hour Movement Guidelines for Adults aged 18–64 years (CSEP) | https://csepguidelines.ca/guidelines/adults-18-64/ | 7 to 9 hours of good-quality sleep on a regular basis, with consistent bed and wake-up times; healthy sleep hygiene (routines, behaviours and environments conducive to sleeping well). The page says "about 7 to 9 hours" and "a steady wake-up time, even on weekends and days off". |
+| Canadian 24-Hour Movement Guidelines for Adults aged 65 years and older (CSEP) | https://csepguidelines.ca/guidelines/adults-65/ | 7 to 8 hours of good-quality sleep on a regular basis, with consistent bed and wake-up times. The page says "about 7 to 8 hours". It says children and teens generally need more, without a number. |
+| MyHealth.Alberta.ca, Insomnia: Improving Your Sleep | https://myhealth.alberta.ca/Health/pages/conditions.aspx?hwid=zq1031 | Insomnia can make it hard to get to sleep, stay asleep, or sleep as long as needed, and can be linked to health problems, medicines and stressful events. Go to bed and wake at the same times; avoid daytime naps. Use the bedroom only for sleeping and sex. If not asleep after about 15 to 20 minutes, get out of bed and do a quiet task until sleepy. A relaxing bedtime routine can include a warm shower, soothing music or herbal tea; meditation or relaxation before bed. Keep the bedroom quiet, dark and cool; a sleep mask and earplugs are options. Avoid or limit caffeine, nicotine and alcohol, and do not use them late in the day or evening. Take prescribed sleep medicine exactly as prescribed. |
+| Health Canada, Caffeine in Foods | https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/caffeine-foods.html | Caffeine is in coffee, tea, cola, energy drinks and chocolate. Side effects may include insomnia. The page names these sources of caffeine and says "for many people, caffeine later in the day can make it harder to fall asleep". No milligram limit is on the page. |
+| Public Health Agency of Canada, Mental health support: Get help | https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html | 911 for immediate danger; 988 for suicide crisis; Health Link 811 in Alberta for non-urgent advice. Contacts only. |
+
+Notes a clinician should still weigh:
+
+- The alcohol line (sleepy at first, lighter and more broken sleep later in the night) is general sleep-health wording, hedged as something that "can" happen.
+- Morning daylight "may help you feel more awake and make it easier to feel sleepy at night" is hedged circadian wording.
+- "Regular movement during the day can support better sleep for many people" is hedged; no activity target is stated.
+- The humidifier line says a humidifier "may help" if dry winter air bothers the nose or throat, and to clean it regularly. No humidity percentage is given.
+- Melatonin is named only as an example of a sleep supplement that is not right for everyone, with advice to ask a provider or pharmacist first. No dose is given.
+- Loud snoring with pauses in breathing or gasping, uncomfortable urges to move the legs at night, and feeling very sleepy during the day are listed as reasons to talk with a provider, not as diagnoses.
+- "More than a couple of weeks" for low mood or worry is a plain prompt, not a diagnostic cutoff.
