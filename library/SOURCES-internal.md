@@ -75,3 +75,25 @@ Notes a clinician should still weigh:
 - Melatonin is named only as an example of a sleep supplement that is not right for everyone, with advice to ask a provider or pharmacist first. No dose is given.
 - Loud snoring with pauses in breathing or gasping, uncomfortable urges to move the legs at night, and feeling very sleepy during the day are listed as reasons to talk with a provider, not as diagnoses.
 - "More than a couple of weeks" for low mood or worry is a plain prompt, not a diagnostic cutoff.
+
+## gentle-eating-through-the-holidays
+
+The public page gives general, everyday ideas for eating through the holidays without guilt. It does not give a meal plan, a calorie target, a weight goal, or a drinks-per-week number. It does not say that a food, tea, walk, or habit treats a digestive condition, an eating disorder, or any other health condition. Health Link at 811 and 988 appear in the care callout as safety contacts. They are phone numbers, not citations of advice. The public page does not name these sources or link to them.
+
+| Source | URL | Fact it backed |
+| --- | --- | --- |
+| Health Canada, Make healthy meals with Canada’s food guide plate | https://www.canada.ca/en/health-canada/services/food-guide/eating-support/cooking/make-healthy-meals-plate.html | Half the plate vegetables and fruits; one-quarter whole grain foods; one-quarter protein foods; choose protein foods that come from plants more often. The plate is a tool, and the amounts shown are not a serving size. The article says “about half of a plate or bowl,” shares the rest between whole grains and protein foods, names beans, lentils, chickpeas, tofu, nuts and seeds, and calls the picture a guide, not a rule. It does not name the food guide. |
+| Canada’s Food Guide snapshot | https://food-guide.canada.ca/en/food-guide-snapshot/ | Messages include plenty of vegetables and fruits, whole grain foods, protein foods, and water as the drink of choice. The article says water can sit beside whatever else is poured. It gives no drink limit. |
+| HealthLink BC, Pregnancy and alcohol use | https://www.healthlinkbc.ca/healthlinkbc-files/pregnancy-and-alcohol-use | There is no known safe amount of alcohol when pregnant or trying to get pregnant. The article says that if you are pregnant or trying to become pregnant, the safest choice is not to drink alcohol. |
+| Canadian guidance summary on alcohol in pregnancy and breastfeeding (SOGC Guideline No. 405 and Canadian Alcohol and Pregnancy Committee updates, as summarized by helpwithdrinking.ca) | https://helpwithdrinking.ca/wp-content/uploads/2024/05/AUD-Pregnancy-Summary-table-Final-May10.pdf | Abstaining from alcohol during pregnancy is the safest option, and abstaining while breastfeeding is the safest option. The article applies “the safest choice is not to drink alcohol” to pregnancy, trying to become pregnant, and breastfeeding. |
+| Public Health Agency of Canada, Mental health support: Get help | https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html | 911 for immediate danger; 988 for suicide crisis; Health Link 811 in Alberta for non-urgent advice. Contacts only. |
+
+Notes a clinician should still weigh:
+
+- The half-plate picture is general healthy-eating guidance, restated without naming a food guide. It is not a personal meal plan.
+- “Skipping meals to save room can leave you very hungry” is everyday wording, hedged with “for many people.”
+- The alcohol line says that if you are pregnant, trying to become pregnant, or breastfeeding, the safest choice is not to drink alcohol. No drink amount is given for anyone else.
+- Eating-distress prompts (thoughts about food taking up the day, skipping meals to make up for eating, feeling out of control, making yourself sick after eating) are reasons to reach out, not diagnostic criteria.
+- The article says a Registered Dietitian is a regulated health professional in Alberta who can provide nutrition therapy, and that a Herbalist & Nutrition Specialist offers education and support and does not replace medical or dietetic care.
+- “Do not start a detox tea, laxative or supplement to make up for holiday eating” is a safety caution, not a product recommendation.
+- Food ideas are plant-based holiday examples. The page does not mention veganism and does not name meat, fish, dairy, eggs, honey, gelatin or bone broth.
